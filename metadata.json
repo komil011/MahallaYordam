@@ -1,0 +1,6 @@
+{
+  "name": "Mahallaga Yordam",
+  "description": "Raqamli mahalla yordamchi portali — fuqarolar va mahalla faollari o'rtasidagi raqamli ko'prik. Murojaatlar qoldirish, statistika va foydalanuvchilarni boshqarish.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
